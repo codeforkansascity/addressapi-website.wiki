@@ -1,4 +1,4 @@
-## # Questions to be answered by the Address API
+## Questions to be answered by the Address API
 * What data is useful?		
 * How current is the data?
 * Where did the data came from?
