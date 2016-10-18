@@ -4,14 +4,14 @@
 * Where did the data came from?
 * Coverage of data set (country, state, county, city)
 * Is it an official source?  Or something we authored/combined from multiple sources?
-* How often is it updated?
+* How often is the data updated?
 * History of data pulls?  Add/Change/Delete
 * Data dictionary
 * Examples/use cases
-* Status page
-* Data we can not get
-* Data we are planning to get
+* Status page (is the database up/down?)
+* List of data we cannot get
+* List of data we are planning to get
 * Good, clear description
 * Number of records/statistics
-* Where do I ask questions
+* Where do users ask questions
 * Identify attributes that the source provides but are not captured by us
