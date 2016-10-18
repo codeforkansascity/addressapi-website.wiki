@@ -3,7 +3,7 @@
 * How current is the data?
 * Where did the data came from?
 * Coverage of data set (country, state, county, city)
-* Is it an official source?  Or something we authored/combined?
+* Is it an official source?  Or something we authored/combined from multiple sources?
 * How often is it updated?
 * History of data pulls?  Add/Change/Delete
 * Data dictionary
