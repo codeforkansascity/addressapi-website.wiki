@@ -15,7 +15,3 @@
 * Number of records/statistics
 * Where do I ask questions
 * Identify attributes that the source provides but are not captured by us
-* Goals?
-* Define which geographic areas we will serve
-* How to use for vacant data?
-* List other APIs that may provide similar data
